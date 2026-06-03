@@ -8,6 +8,12 @@ By identifying customer segments, businesses can improve targeted marketing, cus
 
 ---
 
+## DataSet
+
+The Dataset is uploaded.
+
+---
+
 ## 🎯 Objectives
 
 - Analyze customer shopping behavior.
